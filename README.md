@@ -9,7 +9,7 @@ Most of my professional work was developed in private company repositories, so i
 ## Experience
 
 - **Front-End Developer — DORNICA** · Jun 2026–Present  
-  Building a CNM administration panel with Next.js and TypeScript, including reusable components, API integration, and SSR/SSG.
+  Building an administration panel with Next.js and TypeScript, including reusable components, API integration, and SSR/SSG.
 - **Front-End Developer — Gandom Engineering Group** · Feb 2026–May 2026  
   Developed features for an enterprise business platform using Next.js, TypeScript, Tailwind CSS, and Ant Design. Contributed to [power-vira.ir](https://power-vira.ir/).
 - **Freelance Front-End Developer** · Jan 2025–Jan 2026  
